@@ -1,0 +1,45 @@
+{
+  "label": "C4_sway_motor",
+  "frames": 36566,
+  "device_span_s": 91.4125,
+  "measured_frame_hz": 400.0,
+  "lost_frames": 0,
+  "crc_errors": 0,
+  "overrun": 0,
+  "spi_errors": 0,
+  "valid_frames": 36554,
+  "average_frame_cycles": 25663.04545205929,
+  "statistics_frames": 36516,
+  "gyro_raw_std_rad_s": [
+    0.009493650862405662,
+    0.013565737918842878,
+    0.15666226446797635
+  ],
+  "gyro_nbg_std_rad_s": [
+    0.003580171468258937,
+    0.0021263942864848313,
+    0.1565123462342775
+  ],
+  "accel_mean_m_s2": [
+    0.062348248406900904,
+    0.01781620183628116,
+    9.822092996942668
+  ],
+  "gyro_raw_mean_rad_s": [
+    0.0007765438265956489,
+    0.00030925808825261477,
+    -0.0031337141063573137
+  ],
+  "gyro_nbg_mean_rad_s": [
+    0.0007764756083028912,
+    0.0003093307787127999,
+    -0.003133791148656603
+  ],
+  "statistics_scope": "online valid, error-free seq>=50; sample STD (N-1)",
+  "config": "#ACQ,who=E9,acfg=17,gcfg=17,pwr=0F,sreg=00,odr=400,gyro_dps=2000,accel_g=16,filter_reset=1,A4AA=0A,A4AB=09,A4AC=80,A581=02,A583=00,A584=03,sysclk=160000000,flash=00000104,icache=00000005,baud=460800,spi_hz=1250000,frame=56,crc=CCITT_FALSE,mu=max_axis_q12,timing=TIM2_CC1_1MHz",
+  "interrupted": false,
+  "reset_returncode": 0,
+  "output": "turntable_experiments/data/condition3_sway_motor",
+  "link_pass": true,
+  "raw_sha256": "52b56ec138853a5d045e56239344f3e04c783868d90e4ca289796f8349fd8f7a"
+}

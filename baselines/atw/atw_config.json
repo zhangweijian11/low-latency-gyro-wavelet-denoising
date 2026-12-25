@@ -1,0 +1,11 @@
+{
+  "padding": "A",
+  "mode": "symmetric",
+  "calibration_mode": "symmetric",
+  "moments": "m24",
+  "frequency": "arithmetic",
+  "alignment": "end",
+  "variance": "ddof0",
+  "nonpositive": "zero",
+  "startup": "overlap"
+}

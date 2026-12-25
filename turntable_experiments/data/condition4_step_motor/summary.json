@@ -1,0 +1,45 @@
+{
+  "label": "C4_step_motor",
+  "frames": 36566,
+  "device_span_s": 91.4125,
+  "measured_frame_hz": 400.0,
+  "lost_frames": 0,
+  "crc_errors": 0,
+  "overrun": 0,
+  "spi_errors": 0,
+  "valid_frames": 36554,
+  "average_frame_cycles": 25662.44724607559,
+  "statistics_frames": 36516,
+  "gyro_raw_std_rad_s": [
+    0.012116855661607808,
+    0.014785826329585335,
+    0.47948628463843324
+  ],
+  "gyro_nbg_std_rad_s": [
+    0.005607578312653641,
+    0.0023204381915998937,
+    0.47945191119687325
+  ],
+  "accel_mean_m_s2": [
+    0.07376496333722041,
+    0.006520914824101827,
+    9.82101824319112
+  ],
+  "gyro_raw_mean_rad_s": [
+    0.0006418250415868832,
+    0.00020960470318638242,
+    -0.01444049459853616
+  ],
+  "gyro_nbg_mean_rad_s": [
+    0.0006402721503732764,
+    0.00020944426221647248,
+    -0.01444115431310579
+  ],
+  "statistics_scope": "online valid, error-free seq>=50; sample STD (N-1)",
+  "config": "#ACQ,who=E9,acfg=17,gcfg=17,pwr=0F,sreg=00,odr=400,gyro_dps=2000,accel_g=16,filter_reset=1,A4AA=0A,A4AB=09,A4AC=80,A581=02,A583=00,A584=03,sysclk=160000000,flash=00000104,icache=00000005,baud=460800,spi_hz=1250000,frame=56,crc=CCITT_FALSE,mu=max_axis_q12,timing=TIM2_CC1_1MHz",
+  "interrupted": false,
+  "reset_returncode": 0,
+  "output": "turntable_experiments/data/condition4_step_motor",
+  "link_pass": true,
+  "raw_sha256": "727315f6ab2fa5d7aab777796a6b56ee6bd8a04ef431786f0efb0c702b505dc0"
+}

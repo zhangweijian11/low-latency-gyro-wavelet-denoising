@@ -1,0 +1,34 @@
+# Compiled C/C++ binaries and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.lib
+*.a
+*.exe
+c99_embedded/demo_replay
+c99_embedded/demo_replay.exe
+c99_embedded/gyro_wavelet_nbg.dll
+c99_embedded/libgyro_wavelet_nbg.so
+baselines/kalman_anf_c99/baselines.dll
+baselines/kalman_anf_c99/libbaselines.so
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# External datasets (download separately from official DOI)
+simulation/data/broad_hdf5/*.hdf5
+simulation/data/broad_hdf5/*.h5
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,45 @@
+{
+  "label": "C2_step_fast",
+  "frames": 36566,
+  "device_span_s": 91.4125,
+  "measured_frame_hz": 400.0,
+  "lost_frames": 0,
+  "crc_errors": 0,
+  "overrun": 0,
+  "spi_errors": 0,
+  "valid_frames": 36554,
+  "average_frame_cycles": 25669.816496198655,
+  "statistics_frames": 36516,
+  "gyro_raw_std_rad_s": [
+    0.007786476885810378,
+    0.004153499846810765,
+    0.532301396057116
+  ],
+  "gyro_nbg_std_rad_s": [
+    0.006849339789158559,
+    0.0030232718497380756,
+    0.532300912213332
+  ],
+  "accel_mean_m_s2": [
+    0.07628806746816398,
+    0.009673975325136627,
+    9.818784417295472
+  ],
+  "gyro_raw_mean_rad_s": [
+    0.0008761680545525104,
+    0.00033306288520670716,
+    0.004586275031762258
+  ],
+  "gyro_nbg_mean_rad_s": [
+    0.0008769951164596104,
+    0.00033303468656927155,
+    0.004586041222976202
+  ],
+  "statistics_scope": "online valid, error-free seq>=50; sample STD (N-1)",
+  "config": "#ACQ,who=E9,acfg=17,gcfg=17,pwr=0F,sreg=00,odr=400,gyro_dps=2000,accel_g=16,filter_reset=1,A4AA=0A,A4AB=09,A4AC=80,A581=02,A583=00,A584=03,sysclk=160000000,flash=00000104,icache=00000005,baud=460800,spi_hz=1250000,frame=56,crc=CCITT_FALSE,mu=max_axis_q12,timing=TIM2_CC1_1MHz",
+  "interrupted": false,
+  "reset_returncode": 0,
+  "output": "turntable_experiments/data/condition2_step_fast",
+  "link_pass": true,
+  "raw_sha256": "a7daf566dd8c3eb8be4c2878efd08a61c08a21a35224d43a73d40d975b7ca731"
+}

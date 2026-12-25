@@ -1,0 +1,29 @@
+{
+  "dataset": "BROAD (Berlin Robust Orientation Estimation Assessment Dataset)",
+  "doi": "https://doi.org/10.14279/depositonce-12033",
+  "official_repository": "https://github.com/dlaidig/broad",
+  "reference": "Laidig, D., Caruso, M., Cereatti, A., & Seel, T. (2021). BROAD—A benchmark for robust inertial orientation estimation. Data, 6(7), 72.",
+  "placement_dir": "simulation/data/broad_hdf5",
+  "hdf5_gyro_dataset": "imu_gyr",
+  "units_raw_hdf5": "rad/s",
+  "sampling_rate_hz": 285.7142857142857,
+  "calibration_prefix_range": [0, 889],
+  "segment_length": 2857,
+  "tail_exclusion": 24,
+  "scored_samples_per_segment": 2833,
+  "sigma0_rad_s": 0.0015535731393883717,
+  "note": "Trial 26 contains external vibration excitation and is excluded from the pure noise pool. Each calibration prefix and test segment is demeaned per axis.",
+  "segments": [
+    {"trial": "01_undisturbed_slow_rotation_A", "hdf5_file": "01_undisturbed_slow_rotation_A.hdf5", "parent_group": "01", "start": 45949, "stop": 48806, "axes": ["x", "y", "z"]},
+    {"trial": "01_undisturbed_slow_rotation_A", "hdf5_file": "01_undisturbed_slow_rotation_A.hdf5", "parent_group": "01", "start": 48806, "stop": 51663, "axes": ["x", "y", "z"]},
+    {"trial": "01_undisturbed_slow_rotation_A", "hdf5_file": "01_undisturbed_slow_rotation_A.hdf5", "parent_group": "01", "start": 51663, "stop": 54520, "axes": ["x", "y", "z"]},
+    {"trial": "06_undisturbed_fast_rotation_A", "hdf5_file": "06_undisturbed_fast_rotation_A.hdf5", "parent_group": "06", "start": 46058, "stop": 48915, "axes": ["x", "y", "z"]},
+    {"trial": "06_undisturbed_fast_rotation_A", "hdf5_file": "06_undisturbed_fast_rotation_A.hdf5", "parent_group": "06", "start": 48915, "stop": 51772, "axes": ["x", "y", "z"]},
+    {"trial": "06_undisturbed_fast_rotation_A", "hdf5_file": "06_undisturbed_fast_rotation_A.hdf5", "parent_group": "06", "start": 51772, "stop": 54629, "axes": ["x", "y", "z"]},
+    {"trial": "19_undisturbed_slow_combined_240s", "hdf5_file": "19_undisturbed_slow_combined_240s.hdf5", "parent_group": "19_static_early", "start": 1778, "stop": 4635, "axes": ["x", "y", "z"]},
+    {"trial": "19_undisturbed_slow_combined_240s", "hdf5_file": "19_undisturbed_slow_combined_240s.hdf5", "parent_group": "19_static_early", "start": 4635, "stop": 7492, "axes": ["x", "y", "z"]},
+    {"trial": "19_undisturbed_slow_combined_240s", "hdf5_file": "19_undisturbed_slow_combined_240s.hdf5", "parent_group": "19_static_late", "start": 79317, "stop": 82174, "axes": ["x", "y", "z"]},
+    {"trial": "19_undisturbed_slow_combined_240s", "hdf5_file": "19_undisturbed_slow_combined_240s.hdf5", "parent_group": "19_static_late", "start": 82174, "stop": 85031, "axes": ["x", "y", "z"]},
+    {"trial": "19_undisturbed_slow_combined_240s", "hdf5_file": "19_undisturbed_slow_combined_240s.hdf5", "parent_group": "19_static_late", "start": 85031, "stop": 87888, "axes": ["x", "y", "z"]}
+  ]
+}

@@ -1,0 +1,1 @@
+#ACQ,who=E9,acfg=17,gcfg=17,pwr=0F,sreg=00,odr=400,gyro_dps=2000,accel_g=16,filter_reset=1,A4AA=0A,A4AB=09,A4AC=80,A581=02,A583=00,A584=03,sysclk=160000000,flash=00000104,icache=00000005,baud=460800,spi_hz=1250000,frame=56,crc=CCITT_FALSE,mu=max_axis_q12,timing=TIM2_CC1_1MHz
